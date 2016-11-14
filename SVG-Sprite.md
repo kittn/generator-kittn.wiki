@@ -1,4 +1,4 @@
-> **Warning:** To support IE, you need to initialize `svg4everybody` in your `app.js` with `svg4everybody()`.
+> **Warning:** To support IE, you need to require `svgxuse` in your `app.js` with `require('svgxuse');`.
 
 If you want to use the svg-sprite-functions, simply place your *.svg-Files in the `./src/images/vectorSprite-assets/`-Folder and run `npm run uiimages` from your terminal.
 
