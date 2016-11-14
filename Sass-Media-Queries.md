@@ -3,7 +3,7 @@ To use media-queries, just use the `break`-mixin:
 ```sass
 .box {
   height: 20px;
-  @include break('4') {
+  @include break('l') {
     height: 200px;
   }
 }
@@ -23,37 +23,37 @@ The breakpoints are listed in the `./src/style/_setup.scss`:
 //
 // @type Map
 $kittn-breakpoint-map: (
-  '1': (
+  'xs': (
     size: 320px,
     visibility: false,
     step: true,
     fontsize: false
   ),
-  '2': (
+  's': (
     size: 480px,
     visibility: false,
     step: false,
     fontsize: false
   ),
-  '3': (
+  'sm': (
     size: 560px,
     visibility: false,
     step: true,
     fontsize: false
   ),
-  '4': (
+  'm': (
     size: 768px,
     visibility: false,
     step: true,
     fontsize: 85
   ),
-  '5': (
+  'ml': (
     size: 960px,
     visibility: false,
     step: true,
     fontsize: 90
   ),
-  '6': (
+  'l': (
     size: 1180px,
     visibility: false,
     step: true,
