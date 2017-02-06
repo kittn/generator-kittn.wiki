@@ -11,3 +11,27 @@ Now, in your template you can use this sprite via:
   <use xlink:href="./assets/img/symbol-sprite.svg#filename"></use>
 </svg>
 ```
+
+
+***
+
+
+For background-images, simply use the `vsprite`-Function:
+
+```sass
+.foo
+  +vsprite(search)
+```
+
+Output:
+
+```css
+.foo {
+  background-position: -27.63px -30px;
+  height: 29.18px;
+  width: 30px;
+}
+.foo {
+  background: url(../img/vector-sprite.svg) no-repeat;
+}
+```
