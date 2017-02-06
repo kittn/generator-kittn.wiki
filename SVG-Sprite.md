@@ -21,6 +21,14 @@ For background-images, simply use the `vsprite`-Function:
 ```sass
 .foo
   +vsprite(search)
+
+.bar
+  +vsprite(search, $o: (
+    scale: 2,
+    dimensions: 20 20,
+    repeat: 'true',
+    subtract: 10 20
+  ))
 ```
 
 Output:
